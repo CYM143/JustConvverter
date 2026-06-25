@@ -1,0 +1,6 @@
+# Dir's
+__pycache__/
+
+# File's
+user_config.py
+ffmpeg.exe
