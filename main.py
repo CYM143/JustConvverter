@@ -1,4 +1,7 @@
 import os
 from func import *
 
-main_menu()
+if os.path.exists('user_config.json'):
+    main_menu()
+else:
+    choose_language()

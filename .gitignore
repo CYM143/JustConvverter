@@ -2,5 +2,5 @@
 __pycache__/
 
 # File's
-user_config.py
+user_config.json
 ffmpeg.exe
